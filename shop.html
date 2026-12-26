@@ -8,62 +8,151 @@
     <meta property="og:title" content="Shop - COSYNE WEAR" />
     <meta property="og:description" content="Browse all COSYNE WEAR products." />
     <meta property="og:type" content="website" />
-    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
+  <body class="shop-page">
     <header class="site-header">
       <div class="container">
-        <a class="brand" href="index.html">COSYNE WEAR</a>
-        <nav class="site-nav">
+        <a class="brand" href="index.html" aria-label="COSYNE WEAR home">
+          <span class="brand-mark">CW</span>
+          <span>COSYNE WEAR</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
           <a href="index.html">Home</a>
-          <a href="shop.html">All Products</a>
+          <a class="active" href="shop.html">Shop</a>
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
         </nav>
+        <a class="header-cta" href="#products">Shop now <span aria-hidden="true">→</span></a>
       </div>
     </header>
 
-    <main class="container">
-      <h1>Shop</h1>
-      <p class="muted">Browse our featured products.</p>
-      <p class="momo-note">Tap any price to pay via MTN MoMo to <strong>0593108061</strong>.</p>
-
-      <section class="product-grid">
-        <article class="product-card">
-          <img class="product-img" src="assets/images/rich.jpg" alt="T-shirt" />
-          <h4><a href="product-tshirt.html">Comfy T-Shirt</a></h4>
-          <p>Soft cotton tee — <a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵24</a></p>
-          <div class="thumbs">
-            <img class="product-img product-thumb" src="assets/images/rich.jpg" alt="t1" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-2.svg" alt="t2" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-3.svg" alt="t3" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-4.svg" alt="t4" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-5.svg" alt="t5" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-6.svg" alt="t6" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-7.svg" alt="t7" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-8.svg" alt="t8" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-9.svg" alt="t9" />
-            <img class="product-img product-thumb" src="assets/images/tshirt-10.svg" alt="t10" />
+    <main>
+      <section class="shop-hero">
+        <div class="container shop-hero-inner">
+          <div class="shop-hero-copy">
+            <p class="eyebrow"><span></span> Fresh new collection</p>
+            <h1>Wear your story.<br><em>Own your style.</em></h1>
+            <p class="hero-description">Discover feel-good essentials and statement pieces made to stand out wherever you go.</p>
+            <div class="hero-actions">
+              <a class="hero-button primary" href="#products">Explore collection <span aria-hidden="true">→</span></a>
+              <a class="hero-button secondary" href="contact.html">Talk to us</a>
+            </div>
           </div>
-        </article>
+          <div class="shop-hero-feature">
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <span class="hero-tag">Best seller</span>
+            <img src="assets/images/rich.jpg" alt="Featured COSYNE WEAR T-shirt">
+            <div class="hero-feature-copy">
+              <span>Signature tee</span>
+              <strong>GH₵24</strong>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <article class="product-card">
-          <img class="product-img" src="assets/images/hoodie.svg" alt="Hoodie" />
-          <h4><a href="product-hoodie.html">Relaxed Hoodie</a></h4>
-          <p>Cozy fleece hoodie — <a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵49</a></p>
-        </article>
+      <section class="shop-catalog container" id="products">
+        <div class="catalog-heading">
+          <div>
+            <p class="eyebrow"><span></span> Shop our favorites</p>
+            <h2>Made for every moment</h2>
+          </div>
+          <div class="category-filters" aria-label="Filter products">
+            <button class="filter-chip active" type="button" data-filter="all">All</button>
+            <button class="filter-chip" type="button" data-filter="wear">Wear</button>
+            <button class="filter-chip" type="button" data-filter="accessories">Accessories</button>
+          </div>
+        </div>
 
-        <article class="product-card">
-          <img class="product-img" src="assets/images/cap.svg" alt="Cap" />
-          <h4><a href="product-cap.html">Signature Cap</a></h4>
-          <p>Classic cap — <a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵19</a></p>
-        </article>
+        <div class="product-grid">
+          <article class="product-card featured-card" data-category="wear">
+            <a class="product-image" href="product-tshirt.html">
+              <span class="product-badge">Popular</span>
+              <img src="assets/images/rich.jpg" alt="Comfy COSYNE WEAR T-shirt">
+              <span class="view-product">View product <b>↗</b></span>
+            </a>
+            <div class="product-info">
+              <div>
+                <p class="product-type">Premium cotton</p>
+                <h3><a href="product-tshirt.html">Comfy T-Shirt</a></h3>
+              </div>
+              <div class="product-price"><span>from</span><a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵24</a></div>
+            </div>
+            <div class="thumbs" aria-label="T-shirt color and style previews">
+              <img class="product-thumb" src="assets/images/rich.jpg" alt="T-shirt preview 1">
+              <img class="product-thumb" src="assets/images/tshirt-2.svg" alt="T-shirt preview 2">
+              <img class="product-thumb" src="assets/images/tshirt-3.svg" alt="T-shirt preview 3">
+              <img class="product-thumb" src="assets/images/tshirt-4.svg" alt="T-shirt preview 4">
+            </div>
+          </article>
 
-        <article class="product-card">
-          <img class="product-img" src="assets/images/medal.svg" alt="Victory Medal" />
-          <h4><a href="product-medals.html">Victory Medals</a></h4>
-          <p>Gold achievement medal — <a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵30</a></p>
-        </article>
+          <article class="product-card" data-category="wear">
+            <a class="product-image" href="product-hoodie.html">
+              <span class="product-badge coral">New</span>
+              <img src="assets/images/hoodie.svg" alt="Relaxed COSYNE WEAR hoodie">
+              <span class="view-product">View product <b>↗</b></span>
+            </a>
+            <div class="product-info">
+              <div>
+                <p class="product-type">Soft fleece</p>
+                <h3><a href="product-hoodie.html">Relaxed Hoodie</a></h3>
+              </div>
+              <div class="product-price"><span>from</span><a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵49</a></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <a class="product-image" href="product-cap.html">
+              <img src="assets/images/cap.svg" alt="Signature COSYNE WEAR cap">
+              <span class="view-product">View product <b>↗</b></span>
+            </a>
+            <div class="product-info">
+              <div>
+                <p class="product-type">Everyday essential</p>
+                <h3><a href="product-cap.html">Signature Cap</a></h3>
+              </div>
+              <div class="product-price"><span>from</span><a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵19</a></div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="accessories">
+            <a class="product-image" href="product-medals.html">
+              <span class="product-badge gold">Award</span>
+              <img src="assets/images/medal.svg" alt="Victory achievement medal">
+              <span class="view-product">View product <b>↗</b></span>
+            </a>
+            <div class="product-info">
+              <div>
+                <p class="product-type">Recognition series</p>
+                <h3><a href="product-medals.html">Victory Medals</a></h3>
+              </div>
+              <div class="product-price"><span>from</span><a class="momo-price" href="tel:*170%23" title="Pay with MTN MoMo">GH₵30</a></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="momo-banner">
+          <div class="momo-icon">₵</div>
+          <div>
+            <span>Simple & secure checkout</span>
+            <strong>Pay instantly with MTN MoMo</strong>
+          </div>
+          <a href="tel:*170%23">Dial *170# <b>→</b></a>
+        </div>
+      </section>
+
+      <section class="shop-location container" aria-labelledby="shop-location-title">
+        <div class="shop-location-copy">
+          <p class="eyebrow light"><span></span> Find us nearby</p>
+          <h2 id="shop-location-title">Accra Newtown,<br>Obutu Street.</h2>
+          <p id="location-status" aria-live="polite">Our main location is Accra Newtown, Obutu Street. Use your position for directions.</p>
+          <button id="use-location" class="location-button" type="button">Use my current location <span>⌖</span></button>
+          <a id="open-map" class="location-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Accra%20Newtown%2C%20Obutu%20Street%2C%20Accra%2C%20Ghana&amp;travelmode=driving" target="_blank" rel="noopener">Get directions to our office →</a>
+        </div>
+        <div class="location-map-wrap">
+          <iframe id="location-map" title="Google Map showing COSYNE WEAR office at Accra Newtown, Obutu Street" src="https://www.google.com/maps?q=Accra%20Newtown%2C%20Obutu%20Street%2C%20Accra%2C%20Ghana&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
       </section>
     </main>
 
@@ -73,6 +162,72 @@
       </div>
     </footer>
 
-    <script src="assets/js/main.js"></script>
+    <script>
+      const locationButton = document.getElementById("use-location");
+      const locationStatus = document.getElementById("location-status");
+      const locationMap = document.getElementById("location-map");
+      const openMapLink = document.getElementById("open-map");
+
+      locationButton.addEventListener("click", () => {
+        if (!navigator.geolocation) {
+          locationStatus.textContent = "Location is not supported by this browser.";
+          return;
+        }
+
+        locationButton.disabled = true;
+        locationStatus.textContent = "Getting your location…";
+
+        navigator.geolocation.getCurrentPosition(
+          (position) => {
+            const latitude = position.coords.latitude;
+            const longitude = position.coords.longitude;
+
+            locationMap.src = `https://www.google.com/maps?q=${latitude},${longitude}&output=embed`;
+            openMapLink.href = `https://www.google.com/maps/dir/?api=1&origin=${latitude},${longitude}&destination=Accra%20Newtown%2C%20Obutu%20Street%2C%20Accra%2C%20Ghana&travelmode=driving`;
+            openMapLink.hidden = false;
+            openMapLink.textContent = "Get directions to our office →";
+            locationStatus.textContent = `Your location found: ${latitude.toFixed(5)}, ${longitude.toFixed(5)}. Get directions to Accra Newtown, Obutu Street.`;
+            locationButton.disabled = false;
+            locationButton.textContent = "Update my location";
+          },
+          (error) => {
+            locationButton.disabled = false;
+            const messages = {
+              1: "Location permission was denied. Allow location access in your browser and try again.",
+              2: "Your location could not be determined.",
+              3: "Getting your location timed out. Please try again."
+            };
+            locationStatus.textContent = messages[error.code] || "Unable to get your location.";
+          },
+          { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
+        );
+      });
+
+      const filterButtons = document.querySelectorAll(".filter-chip");
+      const productCards = document.querySelectorAll(".product-card");
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          filterButtons.forEach((item) => item.classList.remove("active"));
+          button.classList.add("active");
+          const filter = button.dataset.filter;
+
+          productCards.forEach((card) => {
+            card.classList.toggle("hidden", filter !== "all" && card.dataset.category !== filter);
+          });
+        });
+      });
+
+      document.querySelectorAll(".thumbs").forEach((thumbRow) => {
+        const card = thumbRow.closest(".product-card");
+        const mainImage = card.querySelector(".product-image img");
+
+        thumbRow.querySelectorAll(".product-thumb").forEach((thumb) => {
+          thumb.addEventListener("click", () => {
+            mainImage.src = thumb.src;
+          });
+        });
+      });
+    </script>
   </body>
 </html>
