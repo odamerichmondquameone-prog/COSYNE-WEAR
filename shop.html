@@ -145,13 +145,13 @@
       <section class="shop-location container" aria-labelledby="shop-location-title">
         <div class="shop-location-copy">
           <p class="eyebrow light"><span></span> Find us nearby</p>
-          <h2 id="shop-location-title">Accra Newtown,<br>Obutu Street.</h2>
-          <p id="location-status" aria-live="polite">Our main location is Accra Newtown, Obutu Street. Use your position for directions.</p>
+          <h2 id="shop-location-title">Accra Newtown,<br>Obutu Road.</h2>
+          <p id="location-status" aria-live="polite">Our office is on Obutu Road in Accra Newtown. Get directions from your location.</p>
           <button id="use-location" class="location-button" type="button">Use my current location <span>⌖</span></button>
-          <a id="open-map" class="location-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Accra%20Newtown%2C%20Obutu%20Street%2C%20Accra%2C%20Ghana&amp;travelmode=driving" target="_blank" rel="noopener">Get directions to our office →</a>
+          <a id="open-map" class="location-link" href="https://maps.app.goo.gl/9iKPdAC7GzNDJ98X8?g_st=iw" target="_blank" rel="noopener">Get directions to our office →</a>
         </div>
         <div class="location-map-wrap">
-          <iframe id="location-map" title="Google Map showing COSYNE WEAR office at Accra Newtown, Obutu Street" src="https://www.google.com/maps?q=Accra%20Newtown%2C%20Obutu%20Street%2C%20Accra%2C%20Ghana&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          <iframe id="location-map" title="Google Map showing COSYNE WEAR office on Obutu Road in Accra Newtown" src="https://www.google.com/maps?q=Obutu%20Road%2C%20Accra%2C%20Ghana&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </div>
       </section>
     </main>
@@ -183,10 +183,10 @@
             const longitude = position.coords.longitude;
 
             locationMap.src = `https://www.google.com/maps?q=${latitude},${longitude}&output=embed`;
-            openMapLink.href = `https://www.google.com/maps/dir/?api=1&origin=${latitude},${longitude}&destination=Accra%20Newtown%2C%20Obutu%20Street%2C%20Accra%2C%20Ghana&travelmode=driving`;
+            openMapLink.href = `https://www.google.com/maps/dir/?api=1&origin=${latitude},${longitude}&destination=Obutu%20Road%2C%20Accra%2C%20Ghana&travelmode=driving`;
             openMapLink.hidden = false;
             openMapLink.textContent = "Get directions to our office →";
-            locationStatus.textContent = `Your location found: ${latitude.toFixed(5)}, ${longitude.toFixed(5)}. Get directions to Accra Newtown, Obutu Street.`;
+            locationStatus.textContent = `Your location found: ${latitude.toFixed(5)}, ${longitude.toFixed(5)}. Get directions to Obutu Road, Accra Newtown.`;
             locationButton.disabled = false;
             locationButton.textContent = "Update my location";
           },
